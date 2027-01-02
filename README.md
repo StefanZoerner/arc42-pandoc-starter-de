@@ -17,11 +17,13 @@ Einfacher Startpunkt für arc42-Architekturdokumentation mit Markdown, Pandoc un
 - [Pandoc](https://pandoc.org) und Make
 - Internetzugang beim Betrachten, wenn die Seite Diagramme enthält (Mermaid wird von einem CDN geladen)
 
+![](images/arc42-pandoc-output-screenshot.png)
+
 ## HTML anpassen
 
 Die Überschriften in den Markdown-Dateien enthalten keine Nummerierung. Pandoc setzt sie beim Generieren der HTML-Seite, das lässt sich über den Parameter `number-sections` in `docs/pandoc.yaml` ein- und ausschalten.
 
-Die vier Hauptfarben stehen oben in `docs/style.css` (`--accent`, `--accent-light`, `--secondary` und `--secondary-light`) und lassen sich dort ändern.
+Die vier Hauptfarben stehen oben in `docs/style.css` (`--accent`, `--accent-light`, `--secondary` und `--secondary-light`) und lassen sich bei Bedarf dort ändern.
 
 ## Lizenz
 
