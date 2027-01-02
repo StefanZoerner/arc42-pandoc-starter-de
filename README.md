@@ -3,8 +3,8 @@ Einfacher Startpunkt für arc42-Architekturdokumentation mit Markdown, Pandoc un
 
 ## Funktionen
 
-- **Vorlage:** arc42-Template auf Deutsch (Version 9.2.3) in Markdown, eine Datei pro Abschnitt (Quelle: [arc42-Downloads](https://arc42.org/download/))
-- **Generierung:** `make arc42` erzeugt daraus eine HTML-Seite unter `build/arc42/`
+- **Vorlage:** arc42-Template auf Deutsch (Version 9.2.3) in Markdown, eine Datei pro Abschnitt (Quelle: [arc42-Downloads](https://arc42.org/download/), dort arc42 · Deutsch · GitHub Markdown · MP · Plain)
+- **Generierung:** `make arc42` erzeugt aus den MD-Dateien eine einzelne HTML-Seite unter `build/arc42/`
 - **Navigation:** Inhaltsverzeichnis mit nummerierten Kapiteln, auf breiten Bildschirmen fest am linken Rand
 - **Diagramme:** Mermaid direkt im Markdown
 - **Weitere Abbildungen:** Dateien aus `docs/arc42/images/` werden automatisch mitkopiert
