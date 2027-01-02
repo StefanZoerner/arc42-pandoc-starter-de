@@ -1,12 +1,12 @@
 # arc42-pandoc-starter-de
-Einfacher Startpunkt für arc42-Architekturdokumentation mit Markdown, Pandoc und Makefile.
+Ein betont einfacher Startpunkt für eine arc42-Architekturdokumentation mit Markdown, Pandoc und Makefile.
 
 ## Funktionen
 
 - **Vorlage:** arc42-Template auf Deutsch (Version 9.2.3) in Markdown, eine Datei pro Abschnitt (Quelle: [arc42-Downloads](https://arc42.org/download/), dort arc42 · Deutsch · GitHub Markdown · MP · Plain)
-- **Generierung:** `make arc42` erzeugt aus den MD-Dateien eine einzelne HTML-Seite unter `build/arc42/`
+- **Generierung:** `make arc42` erzeugt aus den Markdown-Dateien eine einzelne HTML-Seite unter `build/arc42/`
 - **Navigation:** Inhaltsverzeichnis mit nummerierten Kapiteln, auf breiten Bildschirmen fest am linken Rand
-- **Diagramme:** Mermaid direkt im Markdown
+- **Diagramme:** unterstützt Mermaid direkt im Markdown, einfache Beispiele siehe Abschnitt 3 und 5.
 - **Weitere Abbildungen:** Dateien aus `docs/arc42/images/` werden automatisch mitkopiert
 - **Gestaltung:** Farben, Schrift und Breiten zentral in `docs/style.css`
 - **Responsive und druckbar:** angepasste Darstellung für schmale Bildschirme und den Druck
