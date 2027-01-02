@@ -1,0 +1,15 @@
+from: markdown
+to: html5
+standalone: true
+toc: true
+toc-depth: 2
+metadata:
+  title: Architekturdokumentation (arc42)
+  lang: de
+resource-path: [".", "${.}/arc42"]
+include-after-body:
+  - ${.}/mermaid.html
+css:
+  - style.css
+variables:
+  document-css: true

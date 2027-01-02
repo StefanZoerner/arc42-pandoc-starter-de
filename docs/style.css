@@ -1,0 +1,150 @@
+/* Styles for the generated documentation.
+   Colors, fonts and widths can be changed centrally in this block. */
+:root {
+  /* Main colors: to adapt the design, change these four values */
+  --accent:           #2f5f8f;
+  --accent-light:     #a9c3dc;
+  --secondary:        #64748b;
+  --secondary-light:  #cbd5e1;
+
+  /* Derived from the colors above, plus neutrals */
+  --link:             var(--accent);
+  --accent-tint:      color-mix(in srgb, var(--accent-light) 22%, white);
+  --secondary-tint:   color-mix(in srgb, var(--secondary-light) 35%, white);
+  --bg:               #f5f6f8;
+  --surface:          #ffffff;
+  --text:             #1f2933;
+  --border:           #dfe3e8;
+  --tint:             #f6f7f9;
+
+  /* Typography and layout */
+  --font:             system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --text-width:       52rem;
+  --toc-width:        17rem;
+  --radius:           10px;
+}
+
+/* color-scheme: light overrides pandoc's default, which would follow the system's dark mode */
+html { color-scheme: light; background: var(--bg); color: var(--text); scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font);
+  line-height: 1.65;
+  max-width: var(--text-width);
+  margin: 2rem auto;
+  padding: 2.5rem 3rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 30px rgb(0 0 0 / 0.07);
+}
+
+a, a:visited { color: var(--link); text-underline-offset: 2px; }
+
+/* Title banner */
+header#title-block-header {
+  margin: -2.5rem -3rem 2.5rem;
+  padding: 2.5rem 3rem 2rem;
+  text-align: left;
+  background: var(--accent-tint);
+  border-bottom: 4px solid var(--accent);
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+h1.title { margin: 0; font-size: 2.1rem; }
+
+/* Headings */
+h1, h2, h3, h4 { line-height: 1.25; scroll-margin-top: 1rem; }
+h1:not(.title) {
+  margin-top: 3.5rem;
+  padding-bottom: 0.4rem;
+  font-size: 1.9rem;
+  color: var(--accent);
+  border-bottom: 2px solid var(--accent-light);
+}
+h2 {
+  margin-top: 2.4rem;
+  padding-left: 0.7rem;
+  font-size: 1.4rem;
+  border-left: 4px solid var(--accent-light);
+}
+h3 { margin-top: 2rem; font-size: 1.15rem; }
+
+/* Table of contents */
+#TOC {
+  padding: 1rem 1.5rem;
+  background: var(--tint);
+  border-radius: var(--radius);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+#TOC ul { margin: 0; padding-left: 1rem; }
+#TOC > ul { padding-left: 0; }
+#TOC > ul > li { margin-top: 0.6rem; font-weight: 600; }
+#TOC li li { font-weight: 400; }
+#TOC a, #TOC a:visited {
+  display: block;
+  padding-left: 0.4rem;
+  color: var(--text);
+  border-left: 3px solid transparent;
+}
+#TOC a:hover { color: var(--accent); border-left-color: var(--accent); background: var(--accent-tint); }
+
+/* Wide screens: table of contents stays fixed on the left */
+@media screen and (min-width: 82rem) {
+  body { margin-left: max(calc(var(--toc-width) + 3rem), calc((100% - var(--text-width) - 6rem) / 2)); }
+  #TOC {
+    position: fixed;
+    top: 1.5rem;
+    bottom: 1.5rem;
+    left: 1.5rem;
+    width: calc(var(--toc-width) - 3rem);
+    overflow-y: auto;
+    background: var(--surface);
+    border: 1px solid var(--border);
+  }
+}
+
+/* Tables */
+table {
+  display: table;
+  width: 100%;
+  margin: 1.5rem 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  font-size: 0.93rem;
+  hyphens: auto;
+}
+th, td { padding: 0.55rem 0.8rem; border: none; vertical-align: top; }
+thead th { text-align: left; background: var(--secondary-tint); border-bottom: 2px solid var(--secondary); }
+tbody { border: none; }
+tbody td { border-top: 1px solid var(--border); }
+tbody tr:nth-child(even) { background: var(--tint); }
+
+/* Diagrams
+   Diagram colors are set via classDef in the Markdown sources. */
+pre.mermaid {
+  padding: 1rem;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  text-align: center;
+}
+pre.mermaid code { padding: 0; }
+
+/* Narrow screens */
+@media (max-width: 600px) {
+  body { margin: 0; padding: 1rem; border: none; border-radius: 0; }
+  header#title-block-header { margin: -1rem -1rem 1.5rem; padding: 1.5rem 1rem; border-radius: 0; }
+  table { display: block; overflow-x: auto; }
+}
+
+/* Print */
+@media print {
+  body { max-width: none; margin: 0; padding: 0; border: none; box-shadow: none; }
+  header#title-block-header { margin: 0 0 2rem; }
+  header#title-block-header, thead th { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
