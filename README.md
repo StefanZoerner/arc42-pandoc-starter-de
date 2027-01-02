@@ -1,6 +1,8 @@
 # arc42-pandoc-starter-de
 Ein betont einfacher Startpunkt für eine arc42-Architekturdokumentation mit Markdown, Pandoc und Makefile.
 
+🇬🇧 English Version: [arc42-pandoc-starter-en](https://github.com/StefanZoerner/arc42-pandoc-starter-en)
+
 ## Funktionen
 
 - **Vorlage:** arc42-Template auf Deutsch (Version 9.2.3) in Markdown, eine Datei pro Abschnitt (Quelle: [arc42-Downloads](https://arc42.org/download/), dort arc42 · Deutsch · GitHub Markdown · MP · Plain)
