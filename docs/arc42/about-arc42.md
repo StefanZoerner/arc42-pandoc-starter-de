@@ -1,4 +1,4 @@
-# 
+***
 
 **Über arc42**
 
@@ -10,3 +10,5 @@ Template Version 9.2.3-DE. (basiert auf der AsciiDoc Version), November
 
 Created, maintained and © by Dr. Peter Hruschka, Dr. Gernot Starke and
 contributors. Siehe <https://arc42.org>.
+
+![](images/arc42-logo.svg)
