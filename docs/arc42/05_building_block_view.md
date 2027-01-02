@@ -1,5 +1,27 @@
 # Bausteinsicht
 
+```mermaid
+%% Einfaches Beispieldiagramm in Mermaid für einee Zerlegung
+flowchart LR
+
+    user1("«user»<br/><b>Benutzerrolle 1</b>")
+    external1["«external»<br/><b>Fremdsystem 1</b>"]
+
+    subgraph system["«system»<br/><b>Beispiel-System</b><br/>"]
+        direction LR
+
+        A["«module»<br/><b>Baustein A</b>"]
+        B["«module»<br/><b>Baustein B</b>"]
+        C["«module»<br/><b>Baustein C</b>"]
+
+        A -->|verwendet| B
+        A -->|verwendet| C
+    end
+
+    user1 --> A
+    C --> external1
+```
+
 ## Whitebox Gesamtsystem
 
 ***\<Übersichtsdiagramm\>***
